@@ -1,5 +1,7 @@
 # Document Analyzer
 
+![Python](https://img.shields.io/badge/Python-3-3776AB?logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-0.139.2-009688?logo=fastapi&logoColor=white) ![uvicorn](https://img.shields.io/badge/uvicorn-0.51.0-499848) ![langchain-openai](https://img.shields.io/badge/langchain--openai-in_use-1C3C3C?logo=langchain&logoColor=white) ![deepagents](https://img.shields.io/badge/deepagents-0.6.12-1C3C3C) ![Langfuse](https://img.shields.io/badge/Langfuse-4.14.1-000000) ![pytest](https://img.shields.io/badge/pytest-in_use-0A9EDC?logo=pytest&logoColor=white) ![pylint](https://img.shields.io/badge/pylint-in_use-yellow) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-3.3.4-4169E1?logo=postgresql&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-CI-2088FF?logo=githubactions&logoColor=white)
+
 API FastAPI que recebe um PDF, classifica o documento jurídico e extrai os
 campos da categoria identificada, usando um modelo de linguagem via proxy.
 
@@ -89,3 +91,13 @@ do cdnjs, então é preciso de internet).
 Se a API estiver em outro endereço, troque o campo **Endereço da API**. O CORS
 da API libera chamadas vindas de qualquer origem, o que permite abrir a página
 direto do disco durante a aula.
+
+## Architecture overview
+
+```mermaid
+flowchart LR
+    repo["document_analyzer_application"]
+    repo --> d0["document_analyzer/"]
+    repo --> d1["frontend/"]
+    repo --> d2["tests/"]
+```
